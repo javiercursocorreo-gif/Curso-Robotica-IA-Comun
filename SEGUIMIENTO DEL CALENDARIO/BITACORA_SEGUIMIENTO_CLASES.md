@@ -3,7 +3,7 @@
 **Curso:** Robótica e Inteligencia Artificial  
 **Horario habitual:** Martes y Jueves (1.5 horas por sesión / 90 minutos)  
 **Periodo lectivo:** 01/10/2026 a 30/05/2027 (59 clases lectivas totales = 88.5 h)  
-**Estado actual (al 26/11/2026):** **17 clases impartidas (25.5 h · 28.8%)** | **42 clases restantes (63.0 h)**  
+**Estado actual (al 03/12/2026):** **19 clases impartidas (28.5 h · 32.2%)** | **40 clases restantes (60.0 h)**  
 
 ---
 
@@ -98,17 +98,17 @@ El libro contiene exactamente **2 hojas oficiales**:
 * **Clase 15 (19/11, Jueves - IMPARTIDA):** **IA Monográfico 2 (Mundo Digital Senior / NotebookLM - Hasta Punto 5 Botón 2)** *(Manejo de Gemini Book / NotebookLM avanzado: creación de fuentes, notas y síntesis documental)*.
 * **Clase 16 (24/11, Martes - IMPARTIDA):** **IA Monográfico 2 (Finalización completa: Studio, Videojuegos y Libros de Texto)** *(Conclusión definitiva de NotebookLM al 100% con éxito)*.
 * **Clase 17 (26/11, Jueves - IMPARTIDA):** **IA Monográfico 3 (Finalización completa) + Sesión 03 (Ítem #01 `[INFO-003]`)** *(Cuentos y Cómics con NLM terminados al 100% e inicio de Sesión 03)*.
-* **Clase 18 (01/12, Martes - PRÓXIMA CLASE):** IA Sesión 03 (Continuación desde `#02`: Ciencia, Vida Práctica & Radar Geopolítico).
-* **Clase 19 (03/12, Jueves):** ROB 2.3 Aparcamiento asistido (Condición IF-ELSE - ¡Fin Bloque 2!).
+* **Clase 18 (01/12, Martes - IMPARTIDA):** **ROB 2.3 Aparcamiento asistido + ROB 2.4 Ozobot** *(Impartidas ambas clases en la misma sesión — ¡Fin Bloque 2!)*.
+* **Clase 19 (03/12, Jueves - IMPARTIDA HOY):** **IA Monográfico 6 entero (Antigravity IDE y Gestión del Proyecto con IA)** *(Modelo 01·02·03, Mapa Mental de Protocolos y Simulador del Flujo Completo)*.
 * **Martes 08/12:** Festivo Nacional — Inmaculada Concepción.
-* **Clase 20 (10/12, Jueves):** IA Monográfico 4 (Mi Biografía con IA y Redacción Guiada).
-* **Clase 21 (15/12, Martes):** IA Sesión 04 (Aporte de Valor Senior y Prompts Cotidianos - Día 1/2).
-* **Clase 22 (17/12, Jueves):** IA Sesión 04 (Prompts Cotidianos y Resumen de Fin de Año - Día 2/2 - Cierre previo a Navidad).
+* **Clase 20 (10/12, Jueves - PRÓXIMA CLASE):** **IA Sesión 03 (Inicio — Día 1/2)** *(Ciencia, Vida Práctica, Cómic & Flujo)*.
+* **Clase 21 (15/12, Martes):** IA Sesión 03 (Día 2/2 — Radar Geopolítico y Consolidación).
+* **Clase 22 (17/12, Jueves):** IA Monográfico 4 (Mi Biografía con IA y Redacción Guiada — Cierre previo a Navidad).
 
-### 3. Repartición Matemática del Calendario Restante (42 clases)
-* **Robótica:** 6 impartidas (1.1, 1.2, 1.3, 1.4, 2.1, 2.2) + 19 proyectadas = **25 clases totales** (Bloques 1 al 6 prioritario completo).
-* **IA:** 11 impartidas (+ presentación inaugural y Classroom) + 23 proyectadas = **34 clases totales** (7 Monográficos + Sesiones IA 03 a 11 + Sesión 12).
-* **Total:** 17 impartidas + 42 proyectadas = **59 clases lectivas totales (88.5 h)**. **¡Desviación cero (42 / 42 restantes)!**
+### 3. Repartición Matemática del Calendario Restante (40 clases)
+* **Robótica:** 8 impartidas (1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 2.4) + 18 proyectadas = **26 clases totales** (Bloques 1 al 6 prioritario completo).
+* **IA:** 11 impartidas (+ presentación inaugural y Classroom) + 22 proyectadas = **33 clases totales** (Monográficos 4, 5 y 7 + Sesiones IA 03 a 12).
+* **Total:** 19 impartidas + 40 proyectadas = **59 clases lectivas totales (88.5 h)**. **¡Desviación cero (40 / 40 restantes)!**
 
 ---
 

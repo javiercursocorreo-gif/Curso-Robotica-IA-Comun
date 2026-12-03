@@ -152,7 +152,9 @@ clases_impartidas_data = [
     (14, "17/11/2026", "Martes", "1.5 h", "ROB.2: 2.1 Silla de ruedas eléctrica + 2.2 Roomba", "Impartidas clases 2.1 y 2.2 enteras en la misma sesión", "2.1 Silla de ruedas (tracción diferencial) + 2.2 Roomba (bucle infinito y evasión por sensor)", "Robótica"),
     (15, "19/11/2026", "Jueves", "1.5 h", "IA: Monográfico 2 (Hasta Punto 5, Botón 2)", "Impartido Monográfico 2 hasta Punto 5, Botón 2", "Manejo de NotebookLM / Gemini Book avanzado hasta Punto 5 (Botón 2)", "IA (Monográfico)"),
     (16, "24/11/2026", "Martes", "1.5 h", "IA: Monográfico 2 (Finalización completa: Studio, Videojuegos y Libros de Texto)", "Conclusión definitiva del Monográfico 2", "Prácticas de Studio, generación de minijuegos educativos y auditoría de apuntes con libros de texto gratuitos", "IA (Monográfico)"),
-    (17, "26/11/2026", "Jueves", "1.5 h", "IA: Monográfico 3 (Finalización completa) + Sesión 03 (Ítem #01 [INFO-003])", "Fin Monográfico 3 y arranque Sesión 03", "Cuentos y Cómics con NLM terminados al 100%; impartido ítem #01 de Sesión 03 (Novedades Gemini)", "IA")
+    (17, "26/11/2026", "Jueves", "1.5 h", "IA: Monográfico 3 (Finalización completa) + Sesión 03 (Ítem #01 [INFO-003])", "Fin Monográfico 3 y arranque Sesión 03", "Cuentos y Cómics con NLM terminados al 100%; impartido ítem #01 de Sesión 03 (Novedades Gemini)", "IA"),
+    (18, "01/12/2026", "Martes", "1.5 h", "ROB.2: 2.3 Aparcamiento asistido + 2.4 Ozobot", "Impartidas clases 2.3 y 2.4 en la misma sesión", "2.3 Aparcamiento asistido (IF-ELSE) + 2.4 Ozobot seguidor de color (Fin Bloque 2)", "Robótica"),
+    (19, "03/12/2026", "Jueves", "1.5 h", "IA: Monográfico 6 entero (Antigravity IDE y Gestión del Proyecto con IA)", "Monográfico 6 impartido entero", "Flujo completo Profesor-Antigravity-GitHub-Classroom, modelo 01-02-03 y Mapa Mental de Protocolos", "IA (Monográfico)")
 ]
 
 # ------------------------------------------------------------------------------
@@ -168,13 +170,13 @@ def build_bitacora_rows():
     rows.append(f'<row r="2" ht="16">{cell_xml("A2", sub, 6)}</row>')
 
     r_box = [
-        ("MÉTRICA DEL CURSO", "VALOR", "ESTADO AL 26/11/2026"),
-        ("Sesiones Impartidas Acumuladas", "17 clases", "Octubre - Noviembre 2026"),
-        ("Horas Lectivas Impartidas", "25.5 h", "Equivalente al 28.8% del curso oficial"),
-        ("Sesiones Lectivas Restantes", "42 clases (63.0 h)", "Hasta el 27 de mayo de 2027"),
+        ("MÉTRICA DEL CURSO", "VALOR", "ESTADO AL 03/12/2026"),
+        ("Sesiones Impartidas Acumuladas", "19 clases", "Octubre - 03 Diciembre 2026"),
+        ("Horas Lectivas Impartidas", "28.5 h", "Equivalente al 32.2% del curso oficial"),
+        ("Sesiones Lectivas Restantes", "40 clases (60.0 h)", "Del 10/12/2026 al 27/05/2027"),
         ("Total Sesiones Planificadas", "59 clases (88.5 h)", "Cálculo oficial con festivos excluidos"),
-        ("Robótica Impartida", "6 robots completos", "1.1 Puerta, 1.2 Lavadora, 1.3 Ascensor, 1.4 Semáforos, 2.1 Silla de Ruedas y 2.2 Roomba"),
-        ("IA Impartida", "Sesión 01 + Sesión 02 (100%) + Monos 2 y 3 (100%) + S03 (#01)", "Próxima sesión 01/12 continuación de Sesión 03")
+        ("Robótica Impartida", "8 robots completos", "1.1 a 1.4 (Bloque 1) + 2.1, 2.2, 2.3 y 2.4 (Bloque 2)"),
+        ("IA Impartida", "Sesión 01 + Sesión 02 (100%) + Monos 2, 3 y 6 (100%)", "Próxima clase 10/12: Inicio de Sesión 03")
     ]
     for ro, (c1, c2, c3) in enumerate(r_box, start=4):
         st = h_style if ro == 4 else 5
@@ -255,12 +257,12 @@ def build_official_calendar_rows():
 
     r_box = [
         ("PARÁMETRO DEL CURSO", "VALOR", "DIAGNÓSTICO AL 30 DE MAYO"),
-        ("Total Sesiones Lectivas Restantes", "42 clases (63.0 h)", "De 01/12/2026 a 27/05/2027"),
-        ("Robótica Programada (Bloques 1 al 6)", "19 clases restantes (25 totales)", "2.3, 3.1, 3.3-3.5, 4.5-4.6, B5 entero (MIXAMO 2 días), B6.1-B6.4 (Star Wars 2 días)"),
-        ("IA Programada (Monográficos + Sesiones)", "23 clases restantes (34 totales)", "7 Monográficos (NASA 2 días) + Sesiones 03 a 11 (2 días) + Sesión 12"),
-        ("¿LLEGAMOS BIEN O NOS PASAMOS?", "🎯 ENCAJE EXACTO (42 / 42)", "¡CERO DÍAS DE DESVIACIÓN! Cierre oficial el 27/05/2027"),
+        ("Total Sesiones Lectivas Restantes", "40 clases (60.0 h)", "De 10/12/2026 a 27/05/2027"),
+        ("Robótica Programada (Bloques 3 al 6)", "18 clases restantes (26 totales)", "3.1, 3.3-3.5, 4.5-4.6, B5 entero (MIXAMO 2 días), B6.1-B6.4 (Star Wars 2 días)"),
+        ("IA Programada (Monográficos + Sesiones)", "22 clases restantes (33 totales)", "Monos 4, 5 y 7 (NASA 2 días) + Sesiones 03 a 12"),
+        ("¿LLEGAMOS BIEN O NOS PASAMOS?", "🎯 ENCAJE EXACTO (40 / 40)", "¡CERO DÍAS DE DESVIACIÓN! Cierre oficial el 27/05/2027"),
         ("Consecutividad de Robótica", "0 clases consecutivas", "Siempre IA o Monográfico entre robots (alternancia limpia)"),
-        ("Ajuste de Navidad", "Corte limpio en Sesión 04", "Arranque en limpio con Sesión 05 a la vuelta de vacaciones"),
+        ("Ajuste de Navidad", "Cierre 17/12 con Mono 4", "Arranque en limpio con Sesión 04 / 3.1 a la vuelta de Navidad"),
         ("Techo Robótica al 27 de Mayo", "Bloque 6.4 (Interstellar)", "Naves espaciales, Star Trek, Gran Museo Star Wars y Androides"),
         ("Techo IA al 27 de Mayo", "Sesión 12 Comodín + 7 Monográficos", "Lote 1 completo (Sesiones 01 a 10) + Sesiones 11 y 12")
     ]
@@ -274,40 +276,36 @@ def build_official_calendar_rows():
                 cell_xml("D14", "ÁREA", h_style) + cell_xml("E14", "ESTADO", h_style) +
                 cell_xml("F14", "TEMARIO PROYECTADO", h_style) + cell_xml("G14", "HORAS ACUM.", h_style) + cell_xml("H14", "HITO PEDAGÓGICO", h_style) + '</row>')
 
-    # 42 clases proyectadas oficiales
+    # 40 clases proyectadas oficiales (del 10/12/2026 al 27/05/2027)
     future_schedule = [
-        # Clase 18 (01/12/2026, Mar)
-        ("IA", "IA: Sesión 03 (Continuación desde #02: Ciencia, Vida Práctica & Radar Geopolítico)", "Fin Sesión 03"),
-        # Clase 19 (03/12/2026, Jue)
-        ("Robótica", "ROB: 2.3 Aparcamiento asistido (Condición IF-ELSE)", "Fin Bloque 2"),
         # Clase 20 (10/12/2026, Jue)
-        ("IA (Monográfico)", "IA: Monográfico 4 (Mi Biografía con IA y Redacción Guiada)", "Monográfico 4"),
+        ("IA", "IA: Sesión 03 (Día 1/2: Ciencia, Vida Práctica, Cómic & Flujo)", "Inicio Sesión 03"),
         # Clase 21 (15/12/2026, Mar)
-        ("IA", "IA: Sesión 04 (Aporte de Valor Senior y Prompts Cotidianos - Día 1/2)", "Inicio Sesión 04"),
+        ("IA", "IA: Sesión 03 (Día 2/2: Radar Geopolítico y Consolidación)", "Fin Sesión 03"),
         # Clase 22 (17/12/2026, Jue)
-        ("IA", "IA: Sesión 04 (Prompts Cotidianos y Resumen de Fin de Año - Día 2/2)", "Fin Sesión 04 y Cierre previo a Navidad"),
+        ("IA (Monográfico)", "IA: Monográfico 4 (Mi Biografía con IA y Redacción Guiada)", "Monográfico 4 y Cierre previo a Navidad"),
 
-        # --- VUELTA DE NAVIDAD: ARRANCAMOS DIRECTO CON SESIÓN 05 (NO SE CONTINÚA LA 4 A MEDIAS) ---
+        # --- VUELTA DE NAVIDAD ---
         # Clase 23 (12/01/2027, Mar)
-        ("IA", "IA: Sesión 05 (Creatividad Visual y Generación de Imagen - Día 1/2)", "Arranque en limpio Sesión 05"),
+        ("IA", "IA: Sesión 04 (Aporte de Valor Senior y Prompts Cotidianos - Día 1/2)", "Inicio Sesión 04"),
         # Clase 24 (14/01/2027, Jue)
         ("IA (Monográfico)", "IA: Monográfico 5 (El Abuelo Tutor: Matemáticas e Historia)", "Monográfico 5"),
         # Clase 25 (19/01/2027, Mar)
         ("Robótica", "ROB: 3.1 Robot repartidor (Chasis diferencial y ruta)", "Inicio Bloque 3"),
         # Clase 26 (21/01/2027, Jue)
-        ("IA", "IA: Sesión 05 (Diseño Gráfico, Museos y Modelos - Día 2/2)", "Fin Sesión 05"),
+        ("IA", "IA: Sesión 04 (Postal Musical Flow + Prompts Cotidianos - Día 2/2)", "Fin Sesión 04"),
         # Clase 27 (26/01/2027, Mar)
         ("Robótica", "ROB: 3.3 Avión con servos (Posición angular exacta)", "Bloque 3"),
         # Clase 28 (28/01/2027, Jue)
-        ("IA (Monográfico)", "IA: Monográfico 6 (Mapa y Gestión de Proyectos con IA)", "Monográfico 6"),
+        ("IA", "IA: Sesión 05 (Creatividad Visual, Voces AI Studio e Imagen - Día 1/2)", "Inicio Sesión 05"),
         # Clase 29 (02/02/2027, Mar)
-        ("Robótica", "ROB: 3.4 Dron autónomo (Navegación 3D)", "Bloque 3"),
+        ("Robótica", "ROB: 3.4 Dron autónomo (Navegación 3D y Enjambre 22.580 Drones)", "Bloque 3"),
         # Clase 30 (04/02/2027, Jue)
-        ("IA", "IA: Sesión 06 (Asistente Personal de Salud y Bienestar - Día 1/2)", "Inicio Sesión 06"),
+        ("IA", "IA: Sesión 05 (Diseño Gráfico, Museos y Modelos - Día 2/2)", "Fin Sesión 05"),
         # Clase 31 (09/02/2027, Mar)
         ("Robótica", "ROB: 3.5 Penguin-BOT (Sincronización cinemática)", "Fin Bloque 3"),
         # Clase 32 (11/02/2027, Jue)
-        ("IA", "IA: Sesión 06 (Medicación y Hábitos de Vida Diaria - Día 2/2)", "Fin Sesión 06"),
+        ("IA", "IA: Sesión 06 (Asistente Personal de Salud y Bienestar - Día 1/2)", "Inicio Sesión 06"),
         # Clase 33 (16/02/2027, Mar)
         ("Robótica", "ROB: 4.5 Pinza robótica (Sensor de presión y agarre)", "Brazo Robótico"),
         # Clase 34 (18/02/2027, Jue)
@@ -319,11 +317,11 @@ def build_official_calendar_rows():
         # Clase 37 (02/03/2027, Mar)
         ("Robótica", "ROB: 5.1 Perro Unitree Go2 AIR (LiDAR cuadrúpedo)", "Inicio Bloque 5"),
         # Clase 38 (04/03/2027, Jue)
-        ("IA", "IA: Sesión 07 (Domótica y Entorno Inteligente - Día 1/2)", "Inicio Sesión 07"),
+        ("IA", "IA: Sesión 06 (Medicación y Hábitos de Vida Diaria - Día 2/2)", "Fin Sesión 06"),
         # Clase 39 (09/03/2027, Mar)
         ("Robótica", "ROB: 5.2 Robot Bípedo (Equilibrio dinámico)", "Bloque 5"),
         # Clase 40 (11/03/2027, Jue)
-        ("IA", "IA: Sesión 07 (Control por Voz y Asistencia en el Hogar - Día 2/2)", "Fin Sesión 07"),
+        ("IA", "IA: Sesión 07 (Domótica, Atascos Sugiyama y Control por Voz)", "Sesión 07"),
         # Clase 41 (16/03/2027, Mar)
         ("Robótica", "ROB: 5.3 Androide MIXAMO (Parte 1/2: Captura cinemática)", "MIXAMO [Día 1/2]"),
         # Clase 42 (18/03/2027, Jue)
@@ -385,7 +383,7 @@ def build_official_calendar_rows():
                             cell_xml(f"H{r_num}", "Sin clase programada", 11) + '</row>')
             else:
                 h_acum += 1.5
-                if clase_cont <= 17:
+                if clase_cont <= 19:
                     item_real = clases_impartidas_data[clase_cont - 1]
                     area_v = item_real[7]
                     tem_v = item_real[4]
@@ -393,7 +391,7 @@ def build_official_calendar_rows():
                     est_v = "Impartida"
                     f_st = 8
                 else:
-                    f_idx = clase_cont - 18
+                    f_idx = clase_cont - 20
                     area_v, tem_v, obs_v = future_schedule[f_idx]
                     est_v = "Proyectada"
                     if "Monográfico" in area_v:
